@@ -1,0 +1,10 @@
+C:\Users\27673\source\repos\CyberSecurityBotGUI\CyberSecurityBotGUI\bin\Debug\CyberSecurityBotGUI.exe.config
+C:\Users\27673\source\repos\CyberSecurityBotGUI\CyberSecurityBotGUI\bin\Debug\CyberSecurityBotGUI.exe
+C:\Users\27673\source\repos\CyberSecurityBotGUI\CyberSecurityBotGUI\bin\Debug\CyberSecurityBotGUI.pdb
+C:\Users\27673\source\repos\CyberSecurityBotGUI\CyberSecurityBotGUI\obj\Debug\CyberSecurityBotGUI.csproj.AssemblyReference.cache
+C:\Users\27673\source\repos\CyberSecurityBotGUI\CyberSecurityBotGUI\obj\Debug\CyberSecurityBotGUI.MainForm.resources
+C:\Users\27673\source\repos\CyberSecurityBotGUI\CyberSecurityBotGUI\obj\Debug\CyberSecurityBotGUI.Properties.Resources.resources
+C:\Users\27673\source\repos\CyberSecurityBotGUI\CyberSecurityBotGUI\obj\Debug\CyberSecurityBotGUI.csproj.GenerateResource.cache
+C:\Users\27673\source\repos\CyberSecurityBotGUI\CyberSecurityBotGUI\obj\Debug\CyberSecurityBotGUI.csproj.CoreCompileInputs.cache
+C:\Users\27673\source\repos\CyberSecurityBotGUI\CyberSecurityBotGUI\obj\Debug\CyberSecurityBotGUI.exe
+C:\Users\27673\source\repos\CyberSecurityBotGUI\CyberSecurityBotGUI\obj\Debug\CyberSecurityBotGUI.pdb
